@@ -116,7 +116,7 @@ eb deploy
 
 ---
 
-## 📁 Project Structure
+## 📁 Project Structure (inside of GoldReserve)
 
 ```
 /
